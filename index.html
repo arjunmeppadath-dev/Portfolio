@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional BIM Modeler specializing in swimming pool filtration systems - LOD 200 & 400 projects">
+    <title>BIM Modeler Portfolio | Swimming Pool Filtration Systems</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>BIM Portfolio</h1>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title">BIM Modeler</h2>
+                <p class="hero-subtitle">Specializing in Swimming Pool Filtration Systems</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">About</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Dedicated BIM Modeler with a passion for transforming project visions into detailed 3D models. Experienced in leading BIM modeling efforts, collaborating with multidisciplinary teams, and conducting clash detection analyses for optimized project outcomes.
+                    </p>
+                    <p>
+                        Professional BIM Modeler with specialized expertise in swimming pool filtration systems. 
+                        My work encompasses LOD 200 to LOD 400, ensuring precision and accuracy in every project.
+                    </p>
+                    <p>
+                        With a deep understanding of filtration system architecture and BIM methodologies, I create 
+                        detailed 3D models that serve as the foundation for successful construction and installation 
+                        projects. My focus on technical excellence and attention to detail ensures that every model 
+                        meets the highest industry standards.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <h3>LOD 200 to LOD 400</h3>
+                            <p>Schematic Design to Fabrication-Ready Models</p>
+                        </div>
+                        <div class="highlight-item">
+                            <h3>Specialization</h3>
+                            <p>Pool Filtration Systems</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title">Project Showcase</h2>
+            <div class="projects-filter" id="projects-filter">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="200">LOD 200</button>
+                <button class="filter-btn" data-filter="400">LOD 400</button>
+            </div>
+            <div class="projects-grid" id="projects-grid">
+                <!-- Projects will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- PDF Modal -->
+    <div class="modal" id="pdf-modal">
+        <div class="modal-content">
+            <span class="modal-close" id="modal-close">&times;</span>
+            <div class="modal-body">
+                <div id="pdf-selector" class="pdf-selector" style="display: none;">
+                    <!-- PDF tabs will be dynamically added here -->
+                </div>
+                <iframe id="pdf-viewer" src="" frameborder="0"></iframe>
+                <div class="modal-actions">
+                    <a id="pdf-download" href="" download class="btn btn-primary">Download PDF</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Software</h3>
+                    <ul class="skill-list">
+                        <li>Autodesk Revit</li>
+                        <li>AutoCAD</li>
+                        <li>Navisworks</li>
+                        <li>BIM 360</li>
+                        <li>Autodesk Vault</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>LOD Expertise</h3>
+                    <ul class="skill-list">
+                        <li>LOD 200 - Schematic Design</li>
+                        <li>LOD 400 - Fabrication Models</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Filtration Systems</h3>
+                    <ul class="skill-list">
+                        <li>Pool Filtration Design</li>
+                        <li>Balancing tank volume calculation</li>
+                        <li>Piping Systems</li>
+                        <li>Equipment Integration</li>
+                        <li>Equipment and Circulation accessories Quantity calculation</li>
+                        <li>Electrical load calculation</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Technical Skills</h3>
+                    <ul class="skill-list">
+                        <li>3D Modeling</li>
+                        <li>Animation rendering with Navisworks</li>
+                        <li>Model Coordination</li>
+                        <li>Clash Detection</li>
+                        <li>Technical Documentation</li>
+                        <li>Quality Control</li>
+                        <li>Project Management</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p>I'm available for BIM modeling projects and consultations.</p>
+                    <p>Please reach out to discuss your swimming pool filtration system needs.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <strong>Email:</strong>
+                            <a href="mailto:arjunmeppdath@gmail.com">arjunmeppdath@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <strong>LinkedIn:</strong>
+                            <a href="https://www.linkedin.com/in/arjunmeppadath" target="_blank" rel="noopener noreferrer">www.linkedin.com/in/arjunmeppadath</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 BIM Modeler Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
